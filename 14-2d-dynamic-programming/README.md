@@ -1,6 +1,6 @@
 # 14. 2-D Dynamic Programming
 
-**Progress:** NeetCode 150 `0 / 11` | Extra `0` | [← Back to Master List](../README.md)
+**Progress:** NeetCode 150 `1 / 11` | Extra `0` | [← Back to Master List](../README.md)
 
 ## NeetCode 150 Problems
 
@@ -16,7 +16,7 @@
 | 115 | [Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/) | Hard | Pending | — | — | — |
 | 72 | [Edit Distance](https://leetcode.com/problems/edit-distance/) | Medium | Pending | — | — | — |
 | 312 | [Burst Balloons](https://leetcode.com/problems/burst-balloons/) | Hard | Pending | — | — | — |
-| 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | Pending | — | — | — |
+| 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | Solved | [Python](./10-regular-expression-matching/solution.py) | `O(m*n)` / `O(n)` | [Bottom-up 1-D space-optimized DP with `prev_diag`](./10-regular-expression-matching/README.md) |
 
 ## Extra Problems
 

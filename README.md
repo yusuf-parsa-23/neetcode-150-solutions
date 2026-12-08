@@ -4,25 +4,25 @@ A structured, concise collection of LeetCode DSA solutions and brief approaches 
 
 ## Progress
 
-**Total Solved:** `15` (`NeetCode 150: 7 / 150` | `Extra: 8`)
-**NeetCode 150 Breakdown:** Easy `3 / 28` | Medium `1 / 101` | Hard `3 / 21`
+**Total Solved:** `22` (`NeetCode 150: 14 / 150` | `Extra: 8`)
+**NeetCode 150 Breakdown:** Easy `3 / 28` | Medium `2 / 101` | Hard `9 / 21`
 
 | # | Topic | NeetCode 150 | Extra |
 | :-: | :--- | :-: | :-: |
 | 01 | [Arrays & Hashing](./01-arrays-and-hashing/) | `1 / 9` | `7` |
 | 02 | [Two Pointers](./02-two-pointers/) | `2 / 5` | `1` |
 | 03 | [Sliding Window](./03-sliding-window/) | `2 / 6` | `0` |
-| 04 | [Stack](./04-stack/) | `0 / 7` | `0` |
-| 05 | [Binary Search](./05-binary-search/) | `1 / 7` | `0` |
-| 06 | [Linked List](./06-linked-list/) | `0 / 11` | `0` |
-| 07 | [Trees](./07-trees/) | `0 / 15` | `0` |
+| 04 | [Stack](./04-stack/) | `1 / 7` | `0` |
+| 05 | [Binary Search](./05-binary-search/) | `2 / 7` | `0` |
+| 06 | [Linked List](./06-linked-list/) | `3 / 11` | `0` |
+| 07 | [Trees](./07-trees/) | `1 / 15` | `0` |
 | 08 | [Tries](./08-tries/) | `0 / 3` | `0` |
 | 09 | [Heap / Priority Queue](./09-heap-priority-queue/) | `0 / 7` | `0` |
 | 10 | [Backtracking](./10-backtracking/) | `0 / 9` | `0` |
 | 11 | [Graphs](./11-graphs/) | `0 / 13` | `0` |
 | 12 | [Advanced Graphs](./12-advanced-graphs/) | `0 / 6` | `0` |
 | 13 | [1-D Dynamic Programming](./13-1d-dynamic-programming/) | `0 / 12` | `0` |
-| 14 | [2-D Dynamic Programming](./14-2d-dynamic-programming/) | `0 / 11` | `0` |
+| 14 | [2-D Dynamic Programming](./14-2d-dynamic-programming/) | `1 / 11` | `0` |
 | 15 | [Greedy](./15-greedy/) | `0 / 8` | `0` |
 | 16 | [Intervals](./16-intervals/) | `0 / 6` | `0` |
 | 17 | [Math & Geometry](./17-math-and-geometry/) | `0 / 8` | `0` |
@@ -95,7 +95,7 @@ neetcode-150-solutions/
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | Pending | — | — |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | Pending | — | — |
 | 853 | [Car Fleet](https://leetcode.com/problems/car-fleet/) | Medium | Pending | — | — |
-| 84 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Hard | Pending | — | — |
+| 84 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Hard | Solved | [Python](./04-stack/84-largest-rectangle-in-histogram/solution.py) | [Monotonic increasing stack of `(start, height)`](./04-stack/84-largest-rectangle-in-histogram/README.md) |
 
 ### 05. Binary Search
 
@@ -107,7 +107,7 @@ neetcode-150-solutions/
 | 153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | Pending | — | — |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | Pending | — | — |
 | 981 | [Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/) | Medium | Pending | — | — |
-| 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | Pending | — | — |
+| 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | Solved | [Python](./05-binary-search/4-median-of-two-sorted-arrays/solution.py) | [Binary search partition on smaller array](./05-binary-search/4-median-of-two-sorted-arrays/README.md) |
 
 ### 06. Linked List
 
@@ -121,9 +121,9 @@ neetcode-150-solutions/
 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Pending | — | — |
 | 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | Pending | — | — |
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Medium | Pending | — | — |
-| 146 | [LRU Cache](https://leetcode.com/problems/lru-cache/) | Medium | Pending | — | — |
-| 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | Pending | — | — |
-| 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | Pending | — | — |
+| 146 | [LRU Cache](https://leetcode.com/problems/lru-cache/) | Medium | Solved | [Python](./06-linked-list/146-lru-cache/solution.py) | [Hash map + doubly linked list with sentinels](./06-linked-list/146-lru-cache/README.md) |
+| 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | Solved | [Python](./06-linked-list/23-merge-k-sorted-lists/solution.py) | [Divide-and-conquer pairwise list merging](./06-linked-list/23-merge-k-sorted-lists/README.md) |
+| 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | Solved | [Python](./06-linked-list/25-reverse-nodes-in-k-group/solution.py) | [In-place k-node group reversal with dummy head](./06-linked-list/25-reverse-nodes-in-k-group/README.md) |
 
 ### 07. Trees
 
@@ -143,7 +143,7 @@ neetcode-150-solutions/
 | 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Medium | Pending | — | — |
 | 105 | [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium | Pending | — | — |
 | 124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Hard | Pending | — | — |
-| 297 | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | Hard | Pending | — | — |
+| 297 | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | Hard | Solved | [Python](./07-trees/297-serialize-and-deserialize-binary-tree/solution.py) | [Preorder DFS with `"N"` null markers](./07-trees/297-serialize-and-deserialize-binary-tree/README.md) |
 
 ### 08. Tries
 
@@ -239,7 +239,7 @@ neetcode-150-solutions/
 | 115 | [Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/) | Hard | Pending | — | — |
 | 72 | [Edit Distance](https://leetcode.com/problems/edit-distance/) | Medium | Pending | — | — |
 | 312 | [Burst Balloons](https://leetcode.com/problems/burst-balloons/) | Hard | Pending | — | — |
-| 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | Pending | — | — |
+| 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | Solved | [Python](./14-2d-dynamic-programming/10-regular-expression-matching/solution.py) | [Space-optimized bottom-up DP (1-D row)](./14-2d-dynamic-programming/10-regular-expression-matching/README.md) |
 
 ### 15. Greedy
 

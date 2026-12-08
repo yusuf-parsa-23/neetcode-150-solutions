@@ -1,6 +1,6 @@
 # 07. Trees
 
-**Progress:** NeetCode 150 `0 / 15` | Extra `0` | [← Back to Master List](../README.md)
+**Progress:** NeetCode 150 `1 / 15` | Extra `0` | [← Back to Master List](../README.md)
 
 ## NeetCode 150 Problems
 
@@ -20,7 +20,7 @@
 | 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Medium | Pending | — | — | — |
 | 105 | [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium | Pending | — | — | — |
 | 124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Hard | Pending | — | — | — |
-| 297 | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | Hard | Pending | — | — | — |
+| 297 | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | Hard | Solved | [Python](./297-serialize-and-deserialize-binary-tree/solution.py) | `O(n)` / `O(n)` | [Preorder DFS serialization with `"N"` null markers](./297-serialize-and-deserialize-binary-tree/README.md) |
 
 ## Extra Problems
 
