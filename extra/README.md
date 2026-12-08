@@ -1,11 +1,11 @@
 # Extra Problems (Other Topics)
 
-**Solved:** `1` | [← Back to Master List](../README.md)
+**Solved:** `0` | [← Back to Master List](../README.md)
 
-Extra LeetCode problems that fall outside the 9 core topic folders (for example: Dynamic Programming, Heaps / Priority Queue, Backtracking, Greedy, Bit Manipulation, Math, or Design).
+Extra LeetCode problems that fall outside the 18 NeetCode 150 topic folders (for example: Simulation, System/Data Structure Design, String Matching, or standalone topics).
 
-> If an extra problem fits one of the 9 core topics (`01-arrays` through `09-trees-and-graphs`), place it directly inside that topic's folder instead.
+> If an extra problem fits one of the 18 NeetCode 150 topics (`01-arrays-and-hashing` through `18-bit-manipulation`), place it directly inside that topic's folder under **Extra Problems** instead.
 
 | # | Problem | Topic | Difficulty | Solution | Complexity | Brief Approach |
 | :-: | :--- | :--- | :-: | :-: | :-: | :--- |
-| 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Math | Medium | [Python](./7-reverse-integer/solution.py) | `O(log \|x\|)` / `O(1)` | [Reverse digits with pre-overflow bound check](./7-reverse-integer/README.md) |
+| — | *No extra problems added yet* | — | — | — | — | — |
