@@ -1,0 +1,1363 @@
+{
+  "repo": "yusuf-parsa-23/neetcode-150-solutions",
+  "branch": "main",
+  "site": "https://yusuf-parsa-23.github.io/neetcode-150-solutions/",
+  "topics": [
+    {
+      "num": "01",
+      "name": "Arrays & Hashing",
+      "dir": "01-arrays-and-hashing",
+      "problems": [
+        {
+          "id": 217,
+          "title": "Contains Duplicate",
+          "slug": "contains-duplicate",
+          "difficulty": "Easy",
+          "solution": {
+            "folder": "217-contains-duplicate",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(n)",
+            "space": "O(n)",
+            "summary": "Hash set duplicate check",
+            "approach": "Hash set check while scanning `nums`"
+          }
+        },
+        {
+          "id": 242,
+          "title": "Valid Anagram",
+          "slug": "valid-anagram",
+          "difficulty": "Easy",
+          "solution": {
+            "folder": "242-valid-anagram",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(n)",
+            "space": "O(k)",
+            "summary": "Character frequency map comparison",
+            "approach": "Compare character frequency dictionaries"
+          }
+        },
+        {
+          "id": 1,
+          "title": "Two Sum",
+          "slug": "two-sum",
+          "difficulty": "Easy",
+          "solution": {
+            "folder": "1-two-sum",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(n)",
+            "space": "O(n)",
+            "summary": "One-pass complement hash map",
+            "approach": "One-pass hash map lookup for `target - num`"
+          }
+        },
+        {
+          "id": 49,
+          "title": "Group Anagrams",
+          "slug": "group-anagrams",
+          "difficulty": "Medium",
+          "solution": {
+            "folder": "49-group-anagrams",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(n*k log k)",
+            "space": "O(n*k)",
+            "summary": "Sorted-word grouping with `defaultdict`",
+            "approach": "Group strings by sorted character key"
+          }
+        },
+        {
+          "id": 347,
+          "title": "Top K Frequent Elements",
+          "slug": "top-k-frequent-elements",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 238,
+          "title": "Product of Array Except Self",
+          "slug": "product-of-array-except-self",
+          "difficulty": "Medium",
+          "solution": {
+            "folder": "238-product-of-array-except-self",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(n)",
+            "space": "O(1)",
+            "summary": "Prefix & suffix product two-pass",
+            "approach": "Two-pass prefix and suffix product accumulation"
+          }
+        },
+        {
+          "id": 36,
+          "title": "Valid Sudoku",
+          "slug": "valid-sudoku",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 271,
+          "title": "Encode and Decode Strings",
+          "slug": "encode-and-decode-strings",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 128,
+          "title": "Longest Consecutive Sequence",
+          "slug": "longest-consecutive-sequence",
+          "difficulty": "Medium"
+        }
+      ],
+      "extras": [
+        {
+          "id": 14,
+          "title": "Longest Common Prefix",
+          "slug": "longest-common-prefix",
+          "difficulty": "Easy",
+          "solution": {
+            "folder": "14-longest-common-prefix",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(S)",
+            "space": "O(m)",
+            "summary": "Vertical character scanning",
+            "approach": "Vertical scan across all strings by column"
+          }
+        },
+        {
+          "id": 58,
+          "title": "Length of Last Word",
+          "slug": "length-of-last-word",
+          "difficulty": "Easy",
+          "solution": {
+            "folder": "58-length-of-last-word",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(n)",
+            "space": "O(n)",
+            "summary": "Strip and right-split last token",
+            "approach": "Strip whitespace and `rsplit(maxsplit=1)`"
+          }
+        },
+        {
+          "id": 485,
+          "title": "Max Consecutive Ones",
+          "slug": "max-consecutive-ones",
+          "difficulty": "Easy",
+          "solution": {
+            "folder": "485-max-consecutive-ones",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(n)",
+            "space": "O(1)",
+            "summary": "Single-pass streak counter",
+            "approach": "Track current and maximum streak of consecutive `1`s"
+          }
+        },
+        {
+          "id": 1295,
+          "title": "Find Numbers with Even Number of Digits",
+          "slug": "find-numbers-with-even-number-of-digits",
+          "difficulty": "Easy",
+          "solution": {
+            "folder": "1295-find-numbers-with-even-number-of-digits",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(n*d)",
+            "space": "O(d)",
+            "summary": "String digit-count check",
+            "approach": "Convert `abs(num)` to string and count even lengths"
+          }
+        },
+        {
+          "id": 1480,
+          "title": "Running Sum of 1d Array",
+          "slug": "running-sum-of-1d-array",
+          "difficulty": "Easy",
+          "solution": {
+            "folder": "1480-running-sum-of-1d-array",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(n)",
+            "space": "O(n)",
+            "summary": "Prefix sum accumulation",
+            "approach": "Maintain running prefix sum across array"
+          }
+        },
+        {
+          "id": 1672,
+          "title": "Richest Customer Wealth",
+          "slug": "richest-customer-wealth",
+          "difficulty": "Easy",
+          "solution": {
+            "folder": "1672-richest-customer-wealth",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(m*n)",
+            "space": "O(1)",
+            "summary": "Row-wise sum maximum",
+            "approach": "Take maximum row sum over all customers"
+          }
+        },
+        {
+          "id": 1929,
+          "title": "Concatenation of Array",
+          "slug": "concatenation-of-array",
+          "difficulty": "Easy",
+          "solution": {
+            "folder": "1929-concatenation-of-array",
+            "files": [
+              "solution_1.py",
+              "solution_2.py"
+            ],
+            "time": "O(n)",
+            "space": "O(n)",
+            "summary": "List concat / manual copy",
+            "approach": "List concat (`nums + nums`) or manual double-fill"
+          }
+        }
+      ]
+    },
+    {
+      "num": "02",
+      "name": "Two Pointers",
+      "dir": "02-two-pointers",
+      "problems": [
+        {
+          "id": 125,
+          "title": "Valid Palindrome",
+          "slug": "valid-palindrome",
+          "difficulty": "Easy",
+          "solution": {
+            "folder": "125-valid-palindrome",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(n)",
+            "space": "O(n)",
+            "summary": "Two pointers skipping non-alphanumerics",
+            "approach": "Two pointers on lowercased string, skipping non-alnum"
+          }
+        },
+        {
+          "id": 167,
+          "title": "Two Sum II - Input Array Is Sorted",
+          "slug": "two-sum-ii-input-array-is-sorted",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 15,
+          "title": "3Sum",
+          "slug": "3sum",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 11,
+          "title": "Container With Most Water",
+          "slug": "container-with-most-water",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 42,
+          "title": "Trapping Rain Water",
+          "slug": "trapping-rain-water",
+          "difficulty": "Hard",
+          "solution": {
+            "folder": "42-trapping-rain-water",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(n)",
+            "space": "O(1)",
+            "summary": "Two pointers tracking running left/right max",
+            "approach": "Two pointers updating `leftMax`/`rightMax` boundaries"
+          }
+        }
+      ],
+      "extras": [
+        {
+          "id": 1768,
+          "title": "Merge Strings Alternately",
+          "slug": "merge-strings-alternately",
+          "difficulty": "Easy",
+          "solution": {
+            "folder": "1768-merge-strings-alternately",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(m+n)",
+            "space": "O(m+n)",
+            "summary": "Index-wise alternating merge",
+            "approach": "Iterate up to max length, alternating chars"
+          }
+        }
+      ]
+    },
+    {
+      "num": "03",
+      "name": "Sliding Window",
+      "dir": "03-sliding-window",
+      "problems": [
+        {
+          "id": 121,
+          "title": "Best Time to Buy and Sell Stock",
+          "slug": "best-time-to-buy-and-sell-stock",
+          "difficulty": "Easy"
+        },
+        {
+          "id": 3,
+          "title": "Longest Substring Without Repeating Characters",
+          "slug": "longest-substring-without-repeating-characters",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 424,
+          "title": "Longest Repeating Character Replacement",
+          "slug": "longest-repeating-character-replacement",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 567,
+          "title": "Permutation in String",
+          "slug": "permutation-in-string",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 76,
+          "title": "Minimum Window Substring",
+          "slug": "minimum-window-substring",
+          "difficulty": "Hard",
+          "solution": {
+            "folder": "76-minimum-window-substring",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(|s|+|t|)",
+            "space": "O(|s|+|t|)",
+            "summary": "Sliding window with frequency counts (`have == need`)",
+            "approach": "Expand/shrink window while tracking `have == need`"
+          }
+        },
+        {
+          "id": 239,
+          "title": "Sliding Window Maximum",
+          "slug": "sliding-window-maximum",
+          "difficulty": "Hard",
+          "solution": {
+            "folder": "239-sliding-window-maximum",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(n)",
+            "space": "O(k)",
+            "summary": "Monotonic decreasing deque of indices",
+            "approach": "Maintain monotonic decreasing deque of window indices"
+          }
+        }
+      ],
+      "extras": []
+    },
+    {
+      "num": "04",
+      "name": "Stack",
+      "dir": "04-stack",
+      "problems": [
+        {
+          "id": 20,
+          "title": "Valid Parentheses",
+          "slug": "valid-parentheses",
+          "difficulty": "Easy"
+        },
+        {
+          "id": 155,
+          "title": "Min Stack",
+          "slug": "min-stack",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 150,
+          "title": "Evaluate Reverse Polish Notation",
+          "slug": "evaluate-reverse-polish-notation",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 22,
+          "title": "Generate Parentheses",
+          "slug": "generate-parentheses",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 739,
+          "title": "Daily Temperatures",
+          "slug": "daily-temperatures",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 853,
+          "title": "Car Fleet",
+          "slug": "car-fleet",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 84,
+          "title": "Largest Rectangle in Histogram",
+          "slug": "largest-rectangle-in-histogram",
+          "difficulty": "Hard",
+          "solution": {
+            "folder": "84-largest-rectangle-in-histogram",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(n)",
+            "space": "O(n)",
+            "summary": "Monotonic increasing stack of `(start, height)`",
+            "approach": "Monotonic increasing stack of `(start, height)`"
+          }
+        }
+      ],
+      "extras": []
+    },
+    {
+      "num": "05",
+      "name": "Binary Search",
+      "dir": "05-binary-search",
+      "problems": [
+        {
+          "id": 704,
+          "title": "Binary Search",
+          "slug": "binary-search",
+          "difficulty": "Easy",
+          "solution": {
+            "folder": "704-binary-search",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(log n)",
+            "space": "O(1)",
+            "summary": "Iterative binary search",
+            "approach": "Iterative binary search halving `[start, end]`"
+          }
+        },
+        {
+          "id": 74,
+          "title": "Search a 2D Matrix",
+          "slug": "search-a-2d-matrix",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 875,
+          "title": "Koko Eating Bananas",
+          "slug": "koko-eating-bananas",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 153,
+          "title": "Find Minimum in Rotated Sorted Array",
+          "slug": "find-minimum-in-rotated-sorted-array",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 33,
+          "title": "Search in Rotated Sorted Array",
+          "slug": "search-in-rotated-sorted-array",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 981,
+          "title": "Time Based Key-Value Store",
+          "slug": "time-based-key-value-store",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 4,
+          "title": "Median of Two Sorted Arrays",
+          "slug": "median-of-two-sorted-arrays",
+          "difficulty": "Hard",
+          "solution": {
+            "folder": "4-median-of-two-sorted-arrays",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(log(min(m,n)))",
+            "space": "O(1)",
+            "summary": "Binary search partition on smaller array",
+            "approach": "Binary search partition on the smaller array"
+          }
+        }
+      ],
+      "extras": []
+    },
+    {
+      "num": "06",
+      "name": "Linked List",
+      "dir": "06-linked-list",
+      "problems": [
+        {
+          "id": 206,
+          "title": "Reverse Linked List",
+          "slug": "reverse-linked-list",
+          "difficulty": "Easy"
+        },
+        {
+          "id": 21,
+          "title": "Merge Two Sorted Lists",
+          "slug": "merge-two-sorted-lists",
+          "difficulty": "Easy"
+        },
+        {
+          "id": 143,
+          "title": "Reorder List",
+          "slug": "reorder-list",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 19,
+          "title": "Remove Nth Node From End of List",
+          "slug": "remove-nth-node-from-end-of-list",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 138,
+          "title": "Copy List with Random Pointer",
+          "slug": "copy-list-with-random-pointer",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 2,
+          "title": "Add Two Numbers",
+          "slug": "add-two-numbers",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 141,
+          "title": "Linked List Cycle",
+          "slug": "linked-list-cycle",
+          "difficulty": "Easy"
+        },
+        {
+          "id": 287,
+          "title": "Find the Duplicate Number",
+          "slug": "find-the-duplicate-number",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 146,
+          "title": "LRU Cache",
+          "slug": "lru-cache",
+          "difficulty": "Medium",
+          "solution": {
+            "folder": "146-lru-cache",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(1)",
+            "space": "O(cap)",
+            "summary": "Hash map + doubly linked list with sentinels",
+            "approach": "Hash map + doubly linked list with sentinel ends"
+          }
+        },
+        {
+          "id": 23,
+          "title": "Merge k Sorted Lists",
+          "slug": "merge-k-sorted-lists",
+          "difficulty": "Hard",
+          "solution": {
+            "folder": "23-merge-k-sorted-lists",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(N log k)",
+            "space": "O(1)",
+            "summary": "Divide-and-conquer pairwise list merging",
+            "approach": "Bottom-up divide-and-conquer pairwise list merge"
+          }
+        },
+        {
+          "id": 25,
+          "title": "Reverse Nodes in k-Group",
+          "slug": "reverse-nodes-in-k-group",
+          "difficulty": "Hard",
+          "solution": {
+            "folder": "25-reverse-nodes-in-k-group",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(n)",
+            "space": "O(1)",
+            "summary": "In-place k-node group reversal with dummy head",
+            "approach": "In-place k-node group reversal via `groupPrev`"
+          }
+        }
+      ],
+      "extras": []
+    },
+    {
+      "num": "07",
+      "name": "Trees",
+      "dir": "07-trees",
+      "problems": [
+        {
+          "id": 226,
+          "title": "Invert Binary Tree",
+          "slug": "invert-binary-tree",
+          "difficulty": "Easy"
+        },
+        {
+          "id": 104,
+          "title": "Maximum Depth of Binary Tree",
+          "slug": "maximum-depth-of-binary-tree",
+          "difficulty": "Easy"
+        },
+        {
+          "id": 543,
+          "title": "Diameter of Binary Tree",
+          "slug": "diameter-of-binary-tree",
+          "difficulty": "Easy"
+        },
+        {
+          "id": 110,
+          "title": "Balanced Binary Tree",
+          "slug": "balanced-binary-tree",
+          "difficulty": "Easy"
+        },
+        {
+          "id": 100,
+          "title": "Same Tree",
+          "slug": "same-tree",
+          "difficulty": "Easy"
+        },
+        {
+          "id": 572,
+          "title": "Subtree of Another Tree",
+          "slug": "subtree-of-another-tree",
+          "difficulty": "Easy"
+        },
+        {
+          "id": 235,
+          "title": "Lowest Common Ancestor of a Binary Search Tree",
+          "slug": "lowest-common-ancestor-of-a-binary-search-tree",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 102,
+          "title": "Binary Tree Level Order Traversal",
+          "slug": "binary-tree-level-order-traversal",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 199,
+          "title": "Binary Tree Right Side View",
+          "slug": "binary-tree-right-side-view",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 1448,
+          "title": "Count Good Nodes in Binary Tree",
+          "slug": "count-good-nodes-in-binary-tree",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 98,
+          "title": "Validate Binary Search Tree",
+          "slug": "validate-binary-search-tree",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 230,
+          "title": "Kth Smallest Element in a BST",
+          "slug": "kth-smallest-element-in-a-bst",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 105,
+          "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+          "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 124,
+          "title": "Binary Tree Maximum Path Sum",
+          "slug": "binary-tree-maximum-path-sum",
+          "difficulty": "Hard"
+        },
+        {
+          "id": 297,
+          "title": "Serialize and Deserialize Binary Tree",
+          "slug": "serialize-and-deserialize-binary-tree",
+          "difficulty": "Hard",
+          "solution": {
+            "folder": "297-serialize-and-deserialize-binary-tree",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(n)",
+            "space": "O(n)",
+            "summary": "Preorder DFS with `\"N\"` null markers",
+            "approach": "Preorder DFS serialization with `\"N\"` null markers"
+          }
+        }
+      ],
+      "extras": []
+    },
+    {
+      "num": "08",
+      "name": "Tries",
+      "dir": "08-tries",
+      "problems": [
+        {
+          "id": 208,
+          "title": "Implement Trie (Prefix Tree)",
+          "slug": "implement-trie-prefix-tree",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 211,
+          "title": "Design Add and Search Words Data Structure",
+          "slug": "design-add-and-search-words-data-structure",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 212,
+          "title": "Word Search II",
+          "slug": "word-search-ii",
+          "difficulty": "Hard"
+        }
+      ],
+      "extras": []
+    },
+    {
+      "num": "09",
+      "name": "Heap / Priority Queue",
+      "dir": "09-heap-priority-queue",
+      "problems": [
+        {
+          "id": 703,
+          "title": "Kth Largest Element in a Stream",
+          "slug": "kth-largest-element-in-a-stream",
+          "difficulty": "Easy"
+        },
+        {
+          "id": 1046,
+          "title": "Last Stone Weight",
+          "slug": "last-stone-weight",
+          "difficulty": "Easy"
+        },
+        {
+          "id": 973,
+          "title": "K Closest Points to Origin",
+          "slug": "k-closest-points-to-origin",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 215,
+          "title": "Kth Largest Element in an Array",
+          "slug": "kth-largest-element-in-an-array",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 621,
+          "title": "Task Scheduler",
+          "slug": "task-scheduler",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 355,
+          "title": "Design Twitter",
+          "slug": "design-twitter",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 295,
+          "title": "Find Median from Data Stream",
+          "slug": "find-median-from-data-stream",
+          "difficulty": "Hard"
+        }
+      ],
+      "extras": []
+    },
+    {
+      "num": "10",
+      "name": "Backtracking",
+      "dir": "10-backtracking",
+      "problems": [
+        {
+          "id": 78,
+          "title": "Subsets",
+          "slug": "subsets",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 39,
+          "title": "Combination Sum",
+          "slug": "combination-sum",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 46,
+          "title": "Permutations",
+          "slug": "permutations",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 90,
+          "title": "Subsets II",
+          "slug": "subsets-ii",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 40,
+          "title": "Combination Sum II",
+          "slug": "combination-sum-ii",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 79,
+          "title": "Word Search",
+          "slug": "word-search",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 131,
+          "title": "Palindrome Partitioning",
+          "slug": "palindrome-partitioning",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 17,
+          "title": "Letter Combinations of a Phone Number",
+          "slug": "letter-combinations-of-a-phone-number",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 51,
+          "title": "N-Queens",
+          "slug": "n-queens",
+          "difficulty": "Hard"
+        }
+      ],
+      "extras": []
+    },
+    {
+      "num": "11",
+      "name": "Graphs",
+      "dir": "11-graphs",
+      "problems": [
+        {
+          "id": 200,
+          "title": "Number of Islands",
+          "slug": "number-of-islands",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 695,
+          "title": "Max Area of Island",
+          "slug": "max-area-of-island",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 133,
+          "title": "Clone Graph",
+          "slug": "clone-graph",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 286,
+          "title": "Walls and Gates",
+          "slug": "walls-and-gates",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 994,
+          "title": "Rotting Oranges",
+          "slug": "rotting-oranges",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 417,
+          "title": "Pacific Atlantic Water Flow",
+          "slug": "pacific-atlantic-water-flow",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 130,
+          "title": "Surrounded Regions",
+          "slug": "surrounded-regions",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 207,
+          "title": "Course Schedule",
+          "slug": "course-schedule",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 210,
+          "title": "Course Schedule II",
+          "slug": "course-schedule-ii",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 261,
+          "title": "Graph Valid Tree",
+          "slug": "graph-valid-tree",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 323,
+          "title": "Number of Connected Components in an Undirected Graph",
+          "slug": "number-of-connected-components-in-an-undirected-graph",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 684,
+          "title": "Redundant Connection",
+          "slug": "redundant-connection",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 127,
+          "title": "Word Ladder",
+          "slug": "word-ladder",
+          "difficulty": "Hard"
+        }
+      ],
+      "extras": []
+    },
+    {
+      "num": "12",
+      "name": "Advanced Graphs",
+      "dir": "12-advanced-graphs",
+      "problems": [
+        {
+          "id": 332,
+          "title": "Reconstruct Itinerary",
+          "slug": "reconstruct-itinerary",
+          "difficulty": "Hard"
+        },
+        {
+          "id": 1584,
+          "title": "Min Cost to Connect All Points",
+          "slug": "min-cost-to-connect-all-points",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 743,
+          "title": "Network Delay Time",
+          "slug": "network-delay-time",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 778,
+          "title": "Swim in Rising Water",
+          "slug": "swim-in-rising-water",
+          "difficulty": "Hard"
+        },
+        {
+          "id": 269,
+          "title": "Alien Dictionary",
+          "slug": "alien-dictionary",
+          "difficulty": "Hard"
+        },
+        {
+          "id": 787,
+          "title": "Cheapest Flights Within K Stops",
+          "slug": "cheapest-flights-within-k-stops",
+          "difficulty": "Medium"
+        }
+      ],
+      "extras": []
+    },
+    {
+      "num": "13",
+      "name": "1-D Dynamic Programming",
+      "dir": "13-1d-dynamic-programming",
+      "problems": [
+        {
+          "id": 70,
+          "title": "Climbing Stairs",
+          "slug": "climbing-stairs",
+          "difficulty": "Easy"
+        },
+        {
+          "id": 746,
+          "title": "Min Cost Climbing Stairs",
+          "slug": "min-cost-climbing-stairs",
+          "difficulty": "Easy"
+        },
+        {
+          "id": 198,
+          "title": "House Robber",
+          "slug": "house-robber",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 213,
+          "title": "House Robber II",
+          "slug": "house-robber-ii",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 5,
+          "title": "Longest Palindromic Substring",
+          "slug": "longest-palindromic-substring",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 647,
+          "title": "Palindromic Substrings",
+          "slug": "palindromic-substrings",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 91,
+          "title": "Decode Ways",
+          "slug": "decode-ways",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 322,
+          "title": "Coin Change",
+          "slug": "coin-change",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 152,
+          "title": "Maximum Product Subarray",
+          "slug": "maximum-product-subarray",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 139,
+          "title": "Word Break",
+          "slug": "word-break",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 300,
+          "title": "Longest Increasing Subsequence",
+          "slug": "longest-increasing-subsequence",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 416,
+          "title": "Partition Equal Subset Sum",
+          "slug": "partition-equal-subset-sum",
+          "difficulty": "Medium"
+        }
+      ],
+      "extras": []
+    },
+    {
+      "num": "14",
+      "name": "2-D Dynamic Programming",
+      "dir": "14-2d-dynamic-programming",
+      "problems": [
+        {
+          "id": 62,
+          "title": "Unique Paths",
+          "slug": "unique-paths",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 1143,
+          "title": "Longest Common Subsequence",
+          "slug": "longest-common-subsequence",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 309,
+          "title": "Best Time to Buy and Sell Stock with Cooldown",
+          "slug": "best-time-to-buy-and-sell-stock-with-cooldown",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 518,
+          "title": "Coin Change II",
+          "slug": "coin-change-ii",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 494,
+          "title": "Target Sum",
+          "slug": "target-sum",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 97,
+          "title": "Interleaving String",
+          "slug": "interleaving-string",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 329,
+          "title": "Longest Increasing Path in a Matrix",
+          "slug": "longest-increasing-path-in-a-matrix",
+          "difficulty": "Hard"
+        },
+        {
+          "id": 115,
+          "title": "Distinct Subsequences",
+          "slug": "distinct-subsequences",
+          "difficulty": "Hard"
+        },
+        {
+          "id": 72,
+          "title": "Edit Distance",
+          "slug": "edit-distance",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 312,
+          "title": "Burst Balloons",
+          "slug": "burst-balloons",
+          "difficulty": "Hard"
+        },
+        {
+          "id": 10,
+          "title": "Regular Expression Matching",
+          "slug": "regular-expression-matching",
+          "difficulty": "Hard",
+          "solution": {
+            "folder": "10-regular-expression-matching",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(m*n)",
+            "space": "O(n)",
+            "summary": "Space-optimized bottom-up DP (1-D row)",
+            "approach": "Bottom-up 1-D space-optimized DP with `prev_diag`"
+          }
+        }
+      ],
+      "extras": []
+    },
+    {
+      "num": "15",
+      "name": "Greedy",
+      "dir": "15-greedy",
+      "problems": [
+        {
+          "id": 53,
+          "title": "Maximum Subarray",
+          "slug": "maximum-subarray",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 55,
+          "title": "Jump Game",
+          "slug": "jump-game",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 45,
+          "title": "Jump Game II",
+          "slug": "jump-game-ii",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 134,
+          "title": "Gas Station",
+          "slug": "gas-station",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 846,
+          "title": "Hand of Straights",
+          "slug": "hand-of-straights",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 1899,
+          "title": "Merge Triplets to Form Target Triplet",
+          "slug": "merge-triplets-to-form-target-triplet",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 763,
+          "title": "Partition Labels",
+          "slug": "partition-labels",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 678,
+          "title": "Valid Parenthesis String",
+          "slug": "valid-parenthesis-string",
+          "difficulty": "Medium"
+        }
+      ],
+      "extras": []
+    },
+    {
+      "num": "16",
+      "name": "Intervals",
+      "dir": "16-intervals",
+      "problems": [
+        {
+          "id": 57,
+          "title": "Insert Interval",
+          "slug": "insert-interval",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 56,
+          "title": "Merge Intervals",
+          "slug": "merge-intervals",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 435,
+          "title": "Non-overlapping Intervals",
+          "slug": "non-overlapping-intervals",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 252,
+          "title": "Meeting Rooms",
+          "slug": "meeting-rooms",
+          "difficulty": "Easy"
+        },
+        {
+          "id": 253,
+          "title": "Meeting Rooms II",
+          "slug": "meeting-rooms-ii",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 1851,
+          "title": "Minimum Interval to Include Each Query",
+          "slug": "minimum-interval-to-include-each-query",
+          "difficulty": "Hard"
+        }
+      ],
+      "extras": []
+    },
+    {
+      "num": "17",
+      "name": "Math & Geometry",
+      "dir": "17-math-and-geometry",
+      "problems": [
+        {
+          "id": 48,
+          "title": "Rotate Image",
+          "slug": "rotate-image",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 54,
+          "title": "Spiral Matrix",
+          "slug": "spiral-matrix",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 73,
+          "title": "Set Matrix Zeroes",
+          "slug": "set-matrix-zeroes",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 202,
+          "title": "Happy Number",
+          "slug": "happy-number",
+          "difficulty": "Easy"
+        },
+        {
+          "id": 66,
+          "title": "Plus One",
+          "slug": "plus-one",
+          "difficulty": "Easy"
+        },
+        {
+          "id": 50,
+          "title": "Pow(x, n)",
+          "slug": "powx-n",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 43,
+          "title": "Multiply Strings",
+          "slug": "multiply-strings",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 2013,
+          "title": "Detect Squares",
+          "slug": "detect-squares",
+          "difficulty": "Medium"
+        }
+      ],
+      "extras": []
+    },
+    {
+      "num": "18",
+      "name": "Bit Manipulation",
+      "dir": "18-bit-manipulation",
+      "problems": [
+        {
+          "id": 136,
+          "title": "Single Number",
+          "slug": "single-number",
+          "difficulty": "Easy"
+        },
+        {
+          "id": 191,
+          "title": "Number of 1 Bits",
+          "slug": "number-of-1-bits",
+          "difficulty": "Easy"
+        },
+        {
+          "id": 338,
+          "title": "Counting Bits",
+          "slug": "counting-bits",
+          "difficulty": "Easy"
+        },
+        {
+          "id": 190,
+          "title": "Reverse Bits",
+          "slug": "reverse-bits",
+          "difficulty": "Easy"
+        },
+        {
+          "id": 268,
+          "title": "Missing Number",
+          "slug": "missing-number",
+          "difficulty": "Easy"
+        },
+        {
+          "id": 371,
+          "title": "Sum of Two Integers",
+          "slug": "sum-of-two-integers",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 7,
+          "title": "Reverse Integer",
+          "slug": "reverse-integer",
+          "difficulty": "Medium",
+          "solution": {
+            "folder": "7-reverse-integer",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(log |x|)",
+            "space": "O(1)",
+            "summary": "Digit-by-digit reversal with 32-bit overflow check",
+            "approach": "Reverse digits with pre-overflow bound check"
+          }
+        }
+      ],
+      "extras": []
+    }
+  ],
+  "other": []
+}

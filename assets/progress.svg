@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+  <title id="title">NeetCode 150 progress</title>
+  <desc id="desc">18 of 150 NeetCode 150 problems solved (12%). Easy 5/28, Medium 4/101, Hard 9/21. 8 extra problems, 26 solved in total.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E1222"/>
+      <stop offset="1" stop-color="#070914"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E6C879" stop-opacity=".35"/>
+      <stop offset=".45" stop-color="#1C2236" stop-opacity="1"/>
+      <stop offset="1" stop-color="#1C2236" stop-opacity="1"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+    <clipPath id="frame"><rect width="1200" height="310" rx="24"/></clipPath>
+  </defs>
+  <style>
+    .pulse { animation: pulse 4s ease-in-out infinite; }
+    .drift { animation: drift 28s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+    @keyframes drift { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(14px, -10px); } }
+    text { font-family: Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .num { font-variant-numeric: tabular-nums; }
+    .ring { animation: ring 1.8s cubic-bezier(.16, 1, .3, 1) both; }
+    @keyframes ring { from { stroke-dashoffset: 540.35; } }
+    @media (prefers-reduced-motion: reduce) { .pulse, .drift, .ring { animation: none; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="310" fill="url(#bg)"/>
+    <g opacity=".55"><g class="drift"><g stroke="#E6C879" stroke-width="1"><line x1="1060.3" y1="233.8" x2="1038.0" y2="212.8" stroke-opacity="0.239"/><line x1="1060.3" y1="233.8" x2="1030.2" y2="262.4" stroke-opacity="0.217"/><line x1="1060.3" y1="233.8" x2="1131.2" y2="186.1" stroke-opacity="0.129"/><line x1="1060.3" y1="233.8" x2="1015.0" y2="184.5" stroke-opacity="0.166"/><line x1="1060.3" y1="233.8" x2="953.6" y2="257.5" stroke-opacity="0.081"/><line x1="1060.3" y1="233.8" x2="1137.6" y2="241.0" stroke-opacity="0.145"/><line x1="1060.3" y1="233.8" x2="1149.9" y2="189.3" stroke-opacity="0.100"/><line x1="1060.3" y1="233.8" x2="1092.0" y2="201.6" stroke-opacity="0.210"/><line x1="1038.0" y1="212.8" x2="1030.2" y2="262.4" stroke-opacity="0.200"/><line x1="1038.0" y1="212.8" x2="1131.2" y2="186.1" stroke-opacity="0.106"/><line x1="1038.0" y1="212.8" x2="1015.0" y2="184.5" stroke-opacity="0.227"/><line x1="1038.0" y1="212.8" x2="953.6" y2="257.5" stroke-opacity="0.109"/><line x1="1038.0" y1="212.8" x2="1137.6" y2="241.0" stroke-opacity="0.093"/><line x1="1038.0" y1="212.8" x2="1092.0" y2="201.6" stroke-opacity="0.190"/><line x1="955.0" y1="285.8" x2="1030.2" y2="262.4" stroke-opacity="0.142"/><line x1="955.0" y1="285.8" x2="898.5" y2="202.3" stroke-opacity="0.098"/><line x1="955.0" y1="285.8" x2="931.9" y2="281.1" stroke-opacity="0.253"/><line x1="955.0" y1="285.8" x2="953.6" y2="257.5" stroke-opacity="0.243"/><line x1="955.0" y1="285.8" x2="902.4" y2="259.2" stroke-opacity="0.182"/><line x1="955.0" y1="285.8" x2="906.4" y2="293.2" stroke-opacity="0.202"/><line x1="1030.2" y1="262.4" x2="931.9" y2="281.1" stroke-opacity="0.100"/><line x1="1030.2" y1="262.4" x2="1015.0" y2="184.5" stroke-opacity="0.141"/><line x1="1030.2" y1="262.4" x2="953.6" y2="257.5" stroke-opacity="0.146"/><line x1="1030.2" y1="262.4" x2="1137.6" y2="241.0" stroke-opacity="0.081"/><line x1="1030.2" y1="262.4" x2="1092.0" y2="201.6" stroke-opacity="0.127"/><line x1="1131.2" y1="186.1" x2="1137.6" y2="241.0" stroke-opacity="0.190"/><line x1="1131.2" y1="186.1" x2="1149.9" y2="189.3" stroke-opacity="0.262"/><line x1="1131.2" y1="186.1" x2="1092.0" y2="201.6" stroke-opacity="0.216"/><line x1="1131.2" y1="186.1" x2="1178.7" y2="247.5" stroke-opacity="0.145"/><line x1="898.5" y1="202.3" x2="931.9" y2="281.1" stroke-opacity="0.129"/><line x1="898.5" y1="202.3" x2="953.6" y2="257.5" stroke-opacity="0.144"/><line x1="898.5" y1="202.3" x2="902.4" y2="259.2" stroke-opacity="0.186"/><line x1="898.5" y1="202.3" x2="906.4" y2="293.2" stroke-opacity="0.117"/><line x1="898.5" y1="202.3" x2="913.3" y2="181.9" stroke-opacity="0.250"/><line x1="931.9" y1="281.1" x2="953.6" y2="257.5" stroke-opacity="0.236"/><line x1="931.9" y1="281.1" x2="902.4" y2="259.2" stroke-opacity="0.226"/><line x1="931.9" y1="281.1" x2="906.4" y2="293.2" stroke-opacity="0.244"/><line x1="931.9" y1="281.1" x2="913.3" y2="181.9" stroke-opacity="0.098"/><line x1="1015.0" y1="184.5" x2="953.6" y2="257.5" stroke-opacity="0.109"/><line x1="1015.0" y1="184.5" x2="913.3" y2="181.9" stroke-opacity="0.097"/><line x1="1015.0" y1="184.5" x2="1092.0" y2="201.6" stroke-opacity="0.142"/><line x1="953.6" y1="257.5" x2="902.4" y2="259.2" stroke-opacity="0.198"/><line x1="953.6" y1="257.5" x2="906.4" y2="293.2" stroke-opacity="0.182"/><line x1="953.6" y1="257.5" x2="913.3" y2="181.9" stroke-opacity="0.129"/><line x1="1137.6" y1="241.0" x2="1149.9" y2="189.3" stroke-opacity="0.194"/><line x1="1137.6" y1="241.0" x2="1092.0" y2="201.6" stroke-opacity="0.179"/><line x1="1137.6" y1="241.0" x2="1178.7" y2="247.5" stroke-opacity="0.217"/><line x1="902.4" y1="259.2" x2="906.4" y2="293.2" stroke-opacity="0.231"/><line x1="902.4" y1="259.2" x2="913.3" y2="181.9" stroke-opacity="0.144"/><line x1="1149.9" y1="189.3" x2="1092.0" y2="201.6" stroke-opacity="0.182"/><line x1="1149.9" y1="189.3" x2="1178.7" y2="247.5" stroke-opacity="0.170"/><line x1="1092.0" y1="201.6" x2="1178.7" y2="247.5" stroke-opacity="0.104"/></g><g fill="#E6C879"><g class="pulse" style="animation-duration:5.01s;animation-delay:-1.05s"><circle cx="1060.3" cy="233.8" r="4.92" fill-opacity="0.22"/><circle cx="1060.3" cy="233.8" r="2.05"/></g><g class="pulse" style="animation-duration:5.60s;animation-delay:-2.83s"><circle cx="1038.0" cy="212.8" r="4.22" fill-opacity="0.22"/><circle cx="1038.0" cy="212.8" r="1.76"/></g><g class="pulse" style="animation-duration:3.92s;animation-delay:-1.18s"><circle cx="955.0" cy="285.8" r="4.59" fill-opacity="0.22"/><circle cx="955.0" cy="285.8" r="1.91"/></g><g class="pulse" style="animation-duration:3.01s;animation-delay:-2.82s"><circle cx="1030.2" cy="262.4" r="4.18" fill-opacity="0.22"/><circle cx="1030.2" cy="262.4" r="1.74"/></g><g class="pulse" style="animation-duration:3.09s;animation-delay:-1.60s"><circle cx="1131.2" cy="186.1" r="4.12" fill-opacity="0.22"/><circle cx="1131.2" cy="186.1" r="1.72"/></g><g class="pulse" style="animation-duration:4.59s;animation-delay:-0.16s"><circle cx="898.5" cy="202.3" r="4.71" fill-opacity="0.22"/><circle cx="898.5" cy="202.3" r="1.96"/></g><g class="pulse" style="animation-duration:5.43s;animation-delay:-1.92s"><circle cx="931.9" cy="281.1" r="3.80" fill-opacity="0.22"/><circle cx="931.9" cy="281.1" r="1.58"/></g><g class="pulse" style="animation-duration:4.67s;animation-delay:-3.58s"><circle cx="1015.0" cy="184.5" r="2.46" fill-opacity="0.22"/><circle cx="1015.0" cy="184.5" r="1.03"/></g><g class="pulse" style="animation-duration:3.91s;animation-delay:-4.43s"><circle cx="953.6" cy="257.5" r="2.95" fill-opacity="0.22"/><circle cx="953.6" cy="257.5" r="1.23"/></g><g class="pulse" style="animation-duration:3.85s;animation-delay:-1.76s"><circle cx="1137.6" cy="241.0" r="2.93" fill-opacity="0.22"/><circle cx="1137.6" cy="241.0" r="1.22"/></g><g class="pulse" style="animation-duration:5.08s;animation-delay:-5.57s"><circle cx="902.4" cy="259.2" r="4.40" fill-opacity="0.22"/><circle cx="902.4" cy="259.2" r="1.83"/></g><g class="pulse" style="animation-duration:5.83s;animation-delay:-0.82s"><circle cx="906.4" cy="293.2" r="3.63" fill-opacity="0.22"/><circle cx="906.4" cy="293.2" r="1.51"/></g><g class="pulse" style="animation-duration:4.45s;animation-delay:-3.67s"><circle cx="913.3" cy="181.9" r="3.41" fill-opacity="0.22"/><circle cx="913.3" cy="181.9" r="1.42"/></g><g class="pulse" style="animation-duration:5.80s;animation-delay:-1.67s"><circle cx="1149.9" cy="189.3" r="4.51" fill-opacity="0.22"/><circle cx="1149.9" cy="189.3" r="1.88"/></g><g class="pulse" style="animation-duration:5.47s;animation-delay:-0.72s"><circle cx="1092.0" cy="201.6" r="3.90" fill-opacity="0.22"/><circle cx="1092.0" cy="201.6" r="1.63"/></g><g class="pulse" style="animation-duration:4.30s;animation-delay:-3.47s"><circle cx="1178.7" cy="247.5" r="5.12" fill-opacity="0.22"/><circle cx="1178.7" cy="247.5" r="2.13"/></g></g></g></g>
+
+    <text x="180" y="56" text-anchor="middle" font-size="12" letter-spacing="4" fill="#9AA3BC">NEETCODE 150</text>
+    <circle cx="180" cy="180" r="86" fill="none" stroke="#1C2236" stroke-width="8"/>
+    <circle cx="180" cy="180" r="86" fill="none" stroke="#E6C879" stroke-opacity=".35" stroke-width="10" filter="url(#glow)" stroke-dasharray="540.35" stroke-dashoffset="475.51" transform="rotate(-90 180 180)" class="ring"/>
+    <circle cx="180" cy="180" r="86" fill="none" stroke="#E6C879" stroke-width="8" stroke-linecap="round" stroke-dasharray="540.35" stroke-dashoffset="475.51" transform="rotate(-90 180 180)" class="ring"/>
+    <text x="180" y="146" text-anchor="middle" font-size="12" letter-spacing="3" fill="#E6C879">12%</text>
+    <text x="180" y="198" text-anchor="middle" font-size="60" font-weight="200" fill="#F2F4FB" class="num">18</text>
+    <text x="180" y="224" text-anchor="middle" font-size="12" letter-spacing="3" fill="#5C668A">OF 150</text>
+
+    <text x="340" y="56" font-size="12" letter-spacing="4" fill="#9AA3BC">BY DIFFICULTY</text>
+    
+    <text x="340" y="112" font-size="13" font-weight="300" letter-spacing="3" fill="#F2F4FB">EASY</text>
+    <text x="820" y="112" text-anchor="end" font-size="14" fill="#9AA3BC" class="num">5 / 28</text>
+    <rect x="340" y="126" width="480" height="6" rx="3" fill="#1C2236"/>
+    <rect x="340" y="126" width="85.7" height="6" rx="3" fill="#7FC4FF"><animate attributeName="width" from="0" to="85.7" dur="1.6s" begin="0s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/></rect>
+    <text x="340" y="172" font-size="13" font-weight="300" letter-spacing="3" fill="#F2F4FB">MEDIUM</text>
+    <text x="820" y="172" text-anchor="end" font-size="14" fill="#9AA3BC" class="num">4 / 101</text>
+    <rect x="340" y="186" width="480" height="6" rx="3" fill="#1C2236"/>
+    <rect x="340" y="186" width="19.0" height="6" rx="3" fill="#E6C879"><animate attributeName="width" from="0" to="19.0" dur="1.6s" begin="0s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/></rect>
+    <text x="340" y="232" font-size="13" font-weight="300" letter-spacing="3" fill="#F2F4FB">HARD</text>
+    <text x="820" y="232" text-anchor="end" font-size="14" fill="#9AA3BC" class="num">9 / 21</text>
+    <rect x="340" y="246" width="480" height="6" rx="3" fill="#1C2236"/>
+    <rect x="340" y="246" width="205.7" height="6" rx="3" fill="#E8917F"><animate attributeName="width" from="0" to="205.7" dur="1.6s" begin="0s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/></rect>
+
+    <line x1="880" y1="44" x2="880" y2="266" stroke="#1C2236"/>
+
+    <text x="930" y="56" font-size="12" letter-spacing="4" fill="#9AA3BC">OVERALL</text>
+    <text x="930" y="124" font-size="54" font-weight="200" fill="#F2F4FB" class="num">26</text>
+    <text x="930" y="148" font-size="11" letter-spacing="3" fill="#5C668A">TOTAL SOLVED</text>
+    <text x="1060" y="124" font-size="54" font-weight="200" fill="#F2F4FB" class="num">8</text>
+    <text x="1060" y="148" font-size="11" letter-spacing="3" fill="#5C668A">EXTRA</text>
+    <text x="930" y="206" font-size="11" letter-spacing="3" fill="#5C668A">PATTERNS STARTED</text>
+    <text x="1140" y="206" text-anchor="end" font-size="14" fill="#9AA3BC" class="num">9 / 18</text>
+    <text x="930" y="238" font-size="11" letter-spacing="3" fill="#5C668A">PATTERNS COMPLETE</text>
+    <text x="1140" y="238" text-anchor="end" font-size="14" fill="#9AA3BC" class="num">0 / 18</text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="309" rx="24" fill="none" stroke="url(#edge)"/>
+</svg>

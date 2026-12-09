@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" aria-hidden="true">
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E6C879" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#E6C879" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#E6C879" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-300%" y="-300%" width="700%" height="700%"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <style>
+    .pulse { animation: pulse 4s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: .6; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+  </style>
+  <rect x="100" y="13.5" width="1000" height="1" fill="url(#line)"/>
+  <g class="pulse">
+    <circle cx="600" cy="14" r="8" fill="#E6C879" fill-opacity=".4" filter="url(#glow)"/>
+    <circle cx="600" cy="14" r="3" fill="#E6C879"/>
+  </g>
+</svg>
