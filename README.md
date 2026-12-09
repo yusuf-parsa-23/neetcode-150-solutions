@@ -4,12 +4,12 @@ A structured, concise collection of LeetCode DSA solutions and brief approaches 
 
 ## Progress
 
-**Total Solved:** `22` (`NeetCode 150: 14 / 150` | `Extra: 8`)
-**NeetCode 150 Breakdown:** Easy `3 / 28` | Medium `2 / 101` | Hard `9 / 21`
+**Total Solved:** `26` (`NeetCode 150: 18 / 150` | `Extra: 8`)
+**NeetCode 150 Breakdown:** Easy `5 / 28` | Medium `4 / 101` | Hard `9 / 21`
 
 | # | Topic | NeetCode 150 | Extra |
 | :-: | :--- | :-: | :-: |
-| 01 | [Arrays & Hashing](./01-arrays-and-hashing/) | `1 / 9` | `7` |
+| 01 | [Arrays & Hashing](./01-arrays-and-hashing/) | `5 / 9` | `7` |
 | 02 | [Two Pointers](./02-two-pointers/) | `2 / 5` | `1` |
 | 03 | [Sliding Window](./03-sliding-window/) | `2 / 6` | `0` |
 | 04 | [Stack](./04-stack/) | `1 / 7` | `0` |
@@ -54,12 +54,12 @@ neetcode-150-solutions/
 
 | # | Problem | Difficulty | Status | Solution | Approach |
 | :-: | :--- | :-: | :-: | :-: | :--- |
-| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Pending | — | — |
-| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Pending | — | — |
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Solved | [Python](./01-arrays-and-hashing/217-contains-duplicate/solution.py) | [Hash set duplicate check](./01-arrays-and-hashing/217-contains-duplicate/README.md) |
+| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Solved | [Python](./01-arrays-and-hashing/242-valid-anagram/solution.py) | [Character frequency map comparison](./01-arrays-and-hashing/242-valid-anagram/README.md) |
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Solved | [Python](./01-arrays-and-hashing/1-two-sum/solution.py) | [One-pass complement hash map](./01-arrays-and-hashing/1-two-sum/README.md) |
-| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Pending | — | — |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Solved | [Python](./01-arrays-and-hashing/49-group-anagrams/solution.py) | [Sorted-word grouping with `defaultdict`](./01-arrays-and-hashing/49-group-anagrams/README.md) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | Pending | — | — |
-| 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Pending | — | — |
+| 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Solved | [Python](./01-arrays-and-hashing/238-product-of-array-except-self/solution.py) | [Prefix & suffix product two-pass](./01-arrays-and-hashing/238-product-of-array-except-self/README.md) |
 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | Pending | — | — |
 | 271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | Medium | Pending | — | — |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Pending | — | — |

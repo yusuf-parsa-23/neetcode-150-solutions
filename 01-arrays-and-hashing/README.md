@@ -1,17 +1,17 @@
 # 01. Arrays & Hashing
 
-**Progress:** NeetCode 150 `1 / 9` | Extra `7` | [← Back to Master List](../README.md)
+**Progress:** NeetCode 150 `5 / 9` | Extra `7` | [← Back to Master List](../README.md)
 
 ## NeetCode 150 Problems
 
 | # | Problem | Difficulty | Status | Solution | Complexity | Brief Approach |
 | :-: | :--- | :-: | :-: | :-: | :-: | :--- |
-| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Pending | — | — | — |
-| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Pending | — | — | — |
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Solved | [Python](./217-contains-duplicate/solution.py) | `O(n)` / `O(n)` | [Hash set check while scanning `nums`](./217-contains-duplicate/README.md) |
+| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Solved | [Python](./242-valid-anagram/solution.py) | `O(n)` / `O(k)` | [Compare character frequency dictionaries](./242-valid-anagram/README.md) |
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Solved | [Python](./1-two-sum/solution.py) | `O(n)` / `O(n)` | [One-pass hash map lookup for `target - num`](./1-two-sum/README.md) |
-| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Pending | — | — | — |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Solved | [Python](./49-group-anagrams/solution.py) | `O(n*k log k)` / `O(n*k)` | [Group strings by sorted character key](./49-group-anagrams/README.md) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | Pending | — | — | — |
-| 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Pending | — | — | — |
+| 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Solved | [Python](./238-product-of-array-except-self/solution.py) | `O(n)` / `O(1)` | [Two-pass prefix and suffix product accumulation](./238-product-of-array-except-self/README.md) |
 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | Pending | — | — | — |
 | 271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | Medium | Pending | — | — | — |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Pending | — | — | — |
