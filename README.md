@@ -4,11 +4,11 @@
 <img src="./assets/banner.svg" alt="NeetCode 150 Solutions: mastering patterns, one problem at a time" width="100%" />
 
 <a href="https://yusuf-parsa-23.github.io/neetcode-150-solutions/"><img src="https://img.shields.io/badge/Live_Dashboard-Open_%E2%86%97-E6C879?style=for-the-badge&labelColor=0E1222" alt="Open the live dashboard" /></a>
-<img src="https://img.shields.io/badge/NeetCode_150-18_%2F_150-7FC4FF?style=for-the-badge&labelColor=0E1222" alt="NeetCode 150: 18 of 150 solved" />
+<img src="https://img.shields.io/badge/NeetCode_150-23_%2F_150-7FC4FF?style=for-the-badge&labelColor=0E1222" alt="NeetCode 150: 23 of 150 solved" />
 <img src="https://img.shields.io/badge/Extra-8-9AA3BC?style=for-the-badge&labelColor=0E1222" alt="Extra problems: 8" />
 <img src="https://img.shields.io/badge/Language-Python-F2F4FB?style=for-the-badge&labelColor=0E1222&logo=python&logoColor=E6C879" alt="Language: Python" />
 
-<img src="./assets/progress.svg" alt="Progress: 18 of 150 NeetCode 150 problems solved (Easy 5/28, Medium 4/101, Hard 9/21), 8 extra, 26 total" width="100%" />
+<img src="./assets/progress.svg" alt="Progress: 23 of 150 NeetCode 150 problems solved (Easy 5/28, Medium 9/101, Hard 9/21), 8 extra, 31 total" width="100%" />
 
 [Pattern Overview](#pattern-overview) &nbsp;·&nbsp; [Checklist](#neetcode-150-checklist) &nbsp;·&nbsp; [Extra Problems](#extra-problems) &nbsp;·&nbsp; [Structure](#repository-structure) &nbsp;·&nbsp; [Live Dashboard ↗](https://yusuf-parsa-23.github.io/neetcode-150-solutions/)
 
@@ -22,8 +22,8 @@ The 18 patterns of the NeetCode 150, in roadmap order. Each folder holds its pro
 
 | # | Pattern | Progress | NeetCode 150 | Extra |
 | :-: | :--- | :--- | :-: | :-: |
-| 01 | [Arrays & Hashing](./01-arrays-and-hashing/) | `▰▰▰▰▰▰▱▱▱▱` | `5 / 9` | `7` |
-| 02 | [Two Pointers](./02-two-pointers/) | `▰▰▰▰▱▱▱▱▱▱` | `2 / 5` | `1` |
+| 01 | [Arrays & Hashing](./01-arrays-and-hashing/) | `▰▰▰▰▰▰▰▰▰▱` | `8 / 9` | `7` |
+| 02 | [Two Pointers](./02-two-pointers/) | `▰▰▰▰▰▰▰▰▱▱` | `4 / 5` | `1` |
 | 03 | [Sliding Window](./03-sliding-window/) | `▰▰▰▱▱▱▱▱▱▱` | `2 / 6` | `0` |
 | 04 | [Stack](./04-stack/) | `▰▱▱▱▱▱▱▱▱▱` | `1 / 7` | `0` |
 | 05 | [Binary Search](./05-binary-search/) | `▰▰▰▱▱▱▱▱▱▱` | `2 / 7` | `0` |
@@ -49,7 +49,7 @@ The 18 patterns of the NeetCode 150, in roadmap order. Each folder holds its pro
 > Expand a pattern to see every problem with its status, solution, and a one-line approach.
 
 <details>
-<summary><b>01 · Arrays &amp; Hashing</b> &nbsp;<code>▰▰▰▰▰▰▱▱▱▱</code>&nbsp; 5 / 9</summary>
+<summary><b>01 · Arrays &amp; Hashing</b> &nbsp;<code>▰▰▰▰▰▰▰▰▰▱</code>&nbsp; 8 / 9</summary>
 <br />
 
 | # | Problem | Difficulty | Status | Solution | Approach |
@@ -58,23 +58,23 @@ The 18 patterns of the NeetCode 150, in roadmap order. Each folder holds its pro
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | ◆ Solved | [Python](./01-arrays-and-hashing/242-valid-anagram/solution.py) | [Character frequency map comparison](./01-arrays-and-hashing/242-valid-anagram/README.md) |
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | ◆ Solved | [Python](./01-arrays-and-hashing/1-two-sum/solution.py) | [One-pass complement hash map](./01-arrays-and-hashing/1-two-sum/README.md) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | ◆ Solved | [Python](./01-arrays-and-hashing/49-group-anagrams/solution.py) | [Sorted-word grouping with `defaultdict`](./01-arrays-and-hashing/49-group-anagrams/README.md) |
-| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | ◇ Pending | — | — |
+| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | ◆ Solved | [Python](./01-arrays-and-hashing/347-top-k-frequent-elements/solution.py) | [Frequency map sorted by count](./01-arrays-and-hashing/347-top-k-frequent-elements/README.md) |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | ◆ Solved | [Python](./01-arrays-and-hashing/238-product-of-array-except-self/solution.py) | [Prefix & suffix product two-pass](./01-arrays-and-hashing/238-product-of-array-except-self/README.md) |
-| 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | ◇ Pending | — | — |
+| 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | ◆ Solved | [Python](./01-arrays-and-hashing/36-valid-sudoku/solution.py) | [Row, column, and 3x3 box sets](./01-arrays-and-hashing/36-valid-sudoku/README.md) |
 | 271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | Medium | ◇ Pending | — | — |
-| 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | ◇ Pending | — | — |
+| 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | ◆ Solved | [Python](./01-arrays-and-hashing/128-longest-consecutive-sequence/solution.py) | [Hash set sequence-head expansion](./01-arrays-and-hashing/128-longest-consecutive-sequence/README.md) |
 
 </details>
 
 <details>
-<summary><b>02 · Two Pointers</b> &nbsp;<code>▰▰▰▰▱▱▱▱▱▱</code>&nbsp; 2 / 5</summary>
+<summary><b>02 · Two Pointers</b> &nbsp;<code>▰▰▰▰▰▰▰▰▱▱</code>&nbsp; 4 / 5</summary>
 <br />
 
 | # | Problem | Difficulty | Status | Solution | Approach |
 | :-: | :--- | :-: | :-: | :-: | :--- |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | ◆ Solved | [Python](./02-two-pointers/125-valid-palindrome/solution.py) | [Two pointers skipping non-alphanumerics](./02-two-pointers/125-valid-palindrome/README.md) |
-| 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | ◇ Pending | — | — |
-| 15 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | ◇ Pending | — | — |
+| 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | ◆ Solved | [Python](./02-two-pointers/167-two-sum-ii-input-array-is-sorted/solution.py) | [Sorted two-pointer convergence](./02-two-pointers/167-two-sum-ii-input-array-is-sorted/README.md) |
+| 15 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | ◆ Solved | [Python](./02-two-pointers/15-3sum/solution.py) | [Sort + two pointers skipping duplicates](./02-two-pointers/15-3sum/README.md) |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | ◇ Pending | — | — |
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | ◆ Solved | [Python](./02-two-pointers/42-trapping-rain-water/solution.py) | [Two pointers tracking running left/right max](./02-two-pointers/42-trapping-rain-water/README.md) |
 

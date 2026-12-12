@@ -7,7 +7,7 @@
 
 # Arrays & Hashing
 
-<code>▰▰▰▰▰▰▱▱▱▱</code> &nbsp; <b>5 / 9</b> solved &nbsp;·&nbsp; <b>7</b> extra
+<code>▰▰▰▰▰▰▰▰▰▱</code> &nbsp; <b>8 / 9</b> solved &nbsp;·&nbsp; <b>7</b> extra
 
 [Master List](../README.md) &nbsp;·&nbsp; [Two Pointers →](../02-two-pointers/README.md)
 
@@ -21,11 +21,11 @@
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | ◆ Solved | [Python](./242-valid-anagram/solution.py) | `O(n)` / `O(k)` | [Compare character frequency dictionaries](./242-valid-anagram/README.md) |
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | ◆ Solved | [Python](./1-two-sum/solution.py) | `O(n)` / `O(n)` | [One-pass hash map lookup for `target - num`](./1-two-sum/README.md) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | ◆ Solved | [Python](./49-group-anagrams/solution.py) | `O(n*k log k)` / `O(n*k)` | [Group strings by sorted character key](./49-group-anagrams/README.md) |
-| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | ◇ Pending | — | — | — |
+| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | ◆ Solved | [Python](./347-top-k-frequent-elements/solution.py) | `O(n log n)` / `O(n)` | [Count frequencies with a hash map and sort keys descending](./347-top-k-frequent-elements/README.md) |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | ◆ Solved | [Python](./238-product-of-array-except-self/solution.py) | `O(n)` / `O(1)` | [Two-pass prefix and suffix product accumulation](./238-product-of-array-except-self/README.md) |
-| 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | ◇ Pending | — | — | — |
+| 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | ◆ Solved | [Python](./36-valid-sudoku/solution.py) | `O(1)` / `O(1)` | [Track seen digits across row, column, and 3x3 box sets](./36-valid-sudoku/README.md) |
 | 271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | Medium | ◇ Pending | — | — | — |
-| 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | ◇ Pending | — | — | — |
+| 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | ◆ Solved | [Python](./128-longest-consecutive-sequence/solution.py) | `O(n)` / `O(n)` | [Expand sequences from heads (`num - 1 not in set`)](./128-longest-consecutive-sequence/README.md) |
 
 ## Extra Problems
 

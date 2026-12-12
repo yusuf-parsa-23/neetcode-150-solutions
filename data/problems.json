@@ -76,7 +76,17 @@
           "id": 347,
           "title": "Top K Frequent Elements",
           "slug": "top-k-frequent-elements",
-          "difficulty": "Medium"
+          "difficulty": "Medium",
+          "solution": {
+            "folder": "347-top-k-frequent-elements",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(n log n)",
+            "space": "O(n)",
+            "summary": "Frequency map sorted by count",
+            "approach": "Count frequencies with a hash map and sort keys descending"
+          }
         },
         {
           "id": 238,
@@ -98,7 +108,17 @@
           "id": 36,
           "title": "Valid Sudoku",
           "slug": "valid-sudoku",
-          "difficulty": "Medium"
+          "difficulty": "Medium",
+          "solution": {
+            "folder": "36-valid-sudoku",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(1)",
+            "space": "O(1)",
+            "summary": "Row, column, and 3x3 box sets",
+            "approach": "Track seen digits across row, column, and 3x3 box sets"
+          }
         },
         {
           "id": 271,
@@ -110,7 +130,17 @@
           "id": 128,
           "title": "Longest Consecutive Sequence",
           "slug": "longest-consecutive-sequence",
-          "difficulty": "Medium"
+          "difficulty": "Medium",
+          "solution": {
+            "folder": "128-longest-consecutive-sequence",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(n)",
+            "space": "O(n)",
+            "summary": "Hash set sequence-head expansion",
+            "approach": "Expand sequences from heads (`num - 1 not in set`)"
+          }
         }
       ],
       "extras": [
@@ -254,13 +284,33 @@
           "id": 167,
           "title": "Two Sum II - Input Array Is Sorted",
           "slug": "two-sum-ii-input-array-is-sorted",
-          "difficulty": "Medium"
+          "difficulty": "Medium",
+          "solution": {
+            "folder": "167-two-sum-ii-input-array-is-sorted",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(n)",
+            "space": "O(1)",
+            "summary": "Sorted two-pointer convergence",
+            "approach": "Converge left and right pointers toward `target`"
+          }
         },
         {
           "id": 15,
           "title": "3Sum",
           "slug": "3sum",
-          "difficulty": "Medium"
+          "difficulty": "Medium",
+          "solution": {
+            "folder": "15-3sum",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(n^2)",
+            "space": "O(1)",
+            "summary": "Sort + two pointers skipping duplicates",
+            "approach": "Sort array, fix `nums[i]`, and run two pointers skipping duplicates"
+          }
         },
         {
           "id": 11,
