@@ -7,7 +7,7 @@
 
 # Two Pointers
 
-<code>▰▰▰▰▰▰▰▰▱▱</code> &nbsp; <b>4 / 5</b> solved &nbsp;·&nbsp; <b>1</b> extra
+<code>▰▰▰▰▰▰▰▰▰▰</code> &nbsp; <b>5 / 5</b> solved &nbsp;·&nbsp; <b>1</b> extra
 
 [← Arrays & Hashing](../01-arrays-and-hashing/README.md) &nbsp;·&nbsp; [Master List](../README.md) &nbsp;·&nbsp; [Sliding Window →](../03-sliding-window/README.md)
 
@@ -20,7 +20,7 @@
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | ◆ Solved | [Python](./125-valid-palindrome/solution.py) | `O(n)` / `O(n)` | [Two pointers on lowercased string, skipping non-alnum](./125-valid-palindrome/README.md) |
 | 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | ◆ Solved | [Python](./167-two-sum-ii-input-array-is-sorted/solution.py) | `O(n)` / `O(1)` | [Converge left and right pointers toward `target`](./167-two-sum-ii-input-array-is-sorted/README.md) |
 | 15 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | ◆ Solved | [Python](./15-3sum/solution.py) | `O(n^2)` / `O(1)` | [Sort array, fix `nums[i]`, and run two pointers skipping duplicates](./15-3sum/README.md) |
-| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | ◇ Pending | — | — | — |
+| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | ◆ Solved | [Python](./11-container-with-most-water/solution.py) | `O(n)` / `O(1)` | [Advance the shorter boundary inward to maximize area](./11-container-with-most-water/README.md) |
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | ◆ Solved | [Python](./42-trapping-rain-water/solution.py) | `O(n)` / `O(1)` | [Two pointers updating `leftMax`/`rightMax` boundaries](./42-trapping-rain-water/README.md) |
 
 ## Extra Problems

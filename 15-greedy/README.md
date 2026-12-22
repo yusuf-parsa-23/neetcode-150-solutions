@@ -7,7 +7,7 @@
 
 # Greedy
 
-<code>▱▱▱▱▱▱▱▱▱▱</code> &nbsp; <b>0 / 8</b> solved &nbsp;·&nbsp; <b>0</b> extra
+<code>▱▱▱▱▱▱▱▱▱▱</code> &nbsp; <b>0 / 8</b> solved &nbsp;·&nbsp; <b>1</b> extra
 
 [← 2-D Dynamic Programming](../14-2d-dynamic-programming/README.md) &nbsp;·&nbsp; [Master List](../README.md) &nbsp;·&nbsp; [Intervals →](../16-intervals/README.md)
 
@@ -30,4 +30,4 @@
 
 | # | Problem | Difficulty | Solution | Complexity | Brief Approach |
 | :-: | :--- | :-: | :-: | :-: | :--- |
-| — | *No extra problems added yet* | — | — | — | — |
+| 44 | [Wildcard Matching](https://leetcode.com/problems/wildcard-matching/) | Hard | [Python](./44-wildcard-matching/solution.py) | `O(m*n)` / `O(1)` | [Greedy pointer scan backtracking to last `*` on mismatch](./44-wildcard-matching/README.md) |

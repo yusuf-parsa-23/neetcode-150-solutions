@@ -4,11 +4,11 @@
 <img src="./assets/banner.svg" alt="NeetCode 150 Solutions: mastering patterns, one problem at a time" width="100%" />
 
 <a href="https://yusuf-parsa-23.github.io/neetcode-150-solutions/"><img src="https://img.shields.io/badge/Live_Dashboard-Open_%E2%86%97-E6C879?style=for-the-badge&labelColor=0E1222" alt="Open the live dashboard" /></a>
-<img src="https://img.shields.io/badge/NeetCode_150-23_%2F_150-7FC4FF?style=for-the-badge&labelColor=0E1222" alt="NeetCode 150: 23 of 150 solved" />
-<img src="https://img.shields.io/badge/Extra-8-9AA3BC?style=for-the-badge&labelColor=0E1222" alt="Extra problems: 8" />
+<img src="https://img.shields.io/badge/NeetCode_150-24_%2F_150-7FC4FF?style=for-the-badge&labelColor=0E1222" alt="NeetCode 150: 24 of 150 solved" />
+<img src="https://img.shields.io/badge/Extra-10-9AA3BC?style=for-the-badge&labelColor=0E1222" alt="Extra problems: 10" />
 <img src="https://img.shields.io/badge/Language-Python-F2F4FB?style=for-the-badge&labelColor=0E1222&logo=python&logoColor=E6C879" alt="Language: Python" />
 
-<img src="./assets/progress.svg" alt="Progress: 23 of 150 NeetCode 150 problems solved (Easy 5/28, Medium 9/101, Hard 9/21), 8 extra, 31 total" width="100%" />
+<img src="./assets/progress.svg" alt="Progress: 24 of 150 NeetCode 150 problems solved (Easy 5/28, Medium 10/101, Hard 9/21), 10 extra, 34 total" width="100%" />
 
 [Pattern Overview](#pattern-overview) &nbsp;·&nbsp; [Checklist](#neetcode-150-checklist) &nbsp;·&nbsp; [Extra Problems](#extra-problems) &nbsp;·&nbsp; [Structure](#repository-structure) &nbsp;·&nbsp; [Live Dashboard ↗](https://yusuf-parsa-23.github.io/neetcode-150-solutions/)
 
@@ -23,7 +23,7 @@ The 18 patterns of the NeetCode 150, in roadmap order. Each folder holds its pro
 | # | Pattern | Progress | NeetCode 150 | Extra |
 | :-: | :--- | :--- | :-: | :-: |
 | 01 | [Arrays & Hashing](./01-arrays-and-hashing/) | `▰▰▰▰▰▰▰▰▰▱` | `8 / 9` | `7` |
-| 02 | [Two Pointers](./02-two-pointers/) | `▰▰▰▰▰▰▰▰▱▱` | `4 / 5` | `1` |
+| 02 | [Two Pointers](./02-two-pointers/) | `▰▰▰▰▰▰▰▰▰▰` | `5 / 5` | `1` |
 | 03 | [Sliding Window](./03-sliding-window/) | `▰▰▰▱▱▱▱▱▱▱` | `2 / 6` | `0` |
 | 04 | [Stack](./04-stack/) | `▰▱▱▱▱▱▱▱▱▱` | `1 / 7` | `0` |
 | 05 | [Binary Search](./05-binary-search/) | `▰▰▰▱▱▱▱▱▱▱` | `2 / 7` | `0` |
@@ -35,8 +35,8 @@ The 18 patterns of the NeetCode 150, in roadmap order. Each folder holds its pro
 | 11 | [Graphs](./11-graphs/) | `▱▱▱▱▱▱▱▱▱▱` | `0 / 13` | `0` |
 | 12 | [Advanced Graphs](./12-advanced-graphs/) | `▱▱▱▱▱▱▱▱▱▱` | `0 / 6` | `0` |
 | 13 | [1-D Dynamic Programming](./13-1d-dynamic-programming/) | `▱▱▱▱▱▱▱▱▱▱` | `0 / 12` | `0` |
-| 14 | [2-D Dynamic Programming](./14-2d-dynamic-programming/) | `▰▱▱▱▱▱▱▱▱▱` | `1 / 11` | `0` |
-| 15 | [Greedy](./15-greedy/) | `▱▱▱▱▱▱▱▱▱▱` | `0 / 8` | `0` |
+| 14 | [2-D Dynamic Programming](./14-2d-dynamic-programming/) | `▰▱▱▱▱▱▱▱▱▱` | `1 / 11` | `1` |
+| 15 | [Greedy](./15-greedy/) | `▱▱▱▱▱▱▱▱▱▱` | `0 / 8` | `1` |
 | 16 | [Intervals](./16-intervals/) | `▱▱▱▱▱▱▱▱▱▱` | `0 / 6` | `0` |
 | 17 | [Math & Geometry](./17-math-and-geometry/) | `▱▱▱▱▱▱▱▱▱▱` | `0 / 8` | `0` |
 | 18 | [Bit Manipulation](./18-bit-manipulation/) | `▰▱▱▱▱▱▱▱▱▱` | `1 / 7` | `0` |
@@ -67,7 +67,7 @@ The 18 patterns of the NeetCode 150, in roadmap order. Each folder holds its pro
 </details>
 
 <details>
-<summary><b>02 · Two Pointers</b> &nbsp;<code>▰▰▰▰▰▰▰▰▱▱</code>&nbsp; 4 / 5</summary>
+<summary><b>02 · Two Pointers</b> &nbsp;<code>▰▰▰▰▰▰▰▰▰▰</code>&nbsp; 5 / 5</summary>
 <br />
 
 | # | Problem | Difficulty | Status | Solution | Approach |
@@ -75,7 +75,7 @@ The 18 patterns of the NeetCode 150, in roadmap order. Each folder holds its pro
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | ◆ Solved | [Python](./02-two-pointers/125-valid-palindrome/solution.py) | [Two pointers skipping non-alphanumerics](./02-two-pointers/125-valid-palindrome/README.md) |
 | 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | ◆ Solved | [Python](./02-two-pointers/167-two-sum-ii-input-array-is-sorted/solution.py) | [Sorted two-pointer convergence](./02-two-pointers/167-two-sum-ii-input-array-is-sorted/README.md) |
 | 15 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | ◆ Solved | [Python](./02-two-pointers/15-3sum/solution.py) | [Sort + two pointers skipping duplicates](./02-two-pointers/15-3sum/README.md) |
-| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | ◇ Pending | — | — |
+| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | ◆ Solved | [Python](./02-two-pointers/11-container-with-most-water/solution.py) | [Two pointers converging from ends](./02-two-pointers/11-container-with-most-water/README.md) |
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | ◆ Solved | [Python](./02-two-pointers/42-trapping-rain-water/solution.py) | [Two pointers tracking running left/right max](./02-two-pointers/42-trapping-rain-water/README.md) |
 
 </details>
@@ -376,6 +376,8 @@ Problems solved beyond the roadmap, filed under the pattern they practice (or in
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Arrays & Hashing | Easy | [Python](./01-arrays-and-hashing/1672-richest-customer-wealth/solution.py) | [Row-wise sum maximum](./01-arrays-and-hashing/1672-richest-customer-wealth/README.md) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Arrays & Hashing | Easy | [Py 1](./01-arrays-and-hashing/1929-concatenation-of-array/solution_1.py) / [Py 2](./01-arrays-and-hashing/1929-concatenation-of-array/solution_2.py) | [List concat / manual copy](./01-arrays-and-hashing/1929-concatenation-of-array/README.md) |
 | 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Two Pointers | Easy | [Python](./02-two-pointers/1768-merge-strings-alternately/solution.py) | [Index-wise alternating merge](./02-two-pointers/1768-merge-strings-alternately/README.md) |
+| 546 | [Remove Boxes](https://leetcode.com/problems/remove-boxes/) | 2-D Dynamic Programming | Hard | [Python](./14-2d-dynamic-programming/546-remove-boxes/solution.py) | [Memoized 3-D interval DP with trailing count `k`](./14-2d-dynamic-programming/546-remove-boxes/README.md) |
+| 44 | [Wildcard Matching](https://leetcode.com/problems/wildcard-matching/) | Greedy | Hard | [Python](./15-greedy/44-wildcard-matching/solution.py) | [Greedy two-pointer `*` backtracking](./15-greedy/44-wildcard-matching/README.md) |
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 

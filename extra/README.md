@@ -7,7 +7,7 @@
 
 # Extra Problems
 
-<b>0</b> solved here &nbsp;·&nbsp; <b>8</b> extra in total
+<b>0</b> solved here &nbsp;·&nbsp; <b>10</b> extra in total
 
 [← Bit Manipulation](../18-bit-manipulation/README.md) &nbsp;·&nbsp; [Master List](../README.md)
 

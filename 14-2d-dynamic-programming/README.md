@@ -7,7 +7,7 @@
 
 # 2-D Dynamic Programming
 
-<code>▰▱▱▱▱▱▱▱▱▱</code> &nbsp; <b>1 / 11</b> solved &nbsp;·&nbsp; <b>0</b> extra
+<code>▰▱▱▱▱▱▱▱▱▱</code> &nbsp; <b>1 / 11</b> solved &nbsp;·&nbsp; <b>1</b> extra
 
 [← 1-D Dynamic Programming](../13-1d-dynamic-programming/README.md) &nbsp;·&nbsp; [Master List](../README.md) &nbsp;·&nbsp; [Greedy →](../15-greedy/README.md)
 
@@ -33,4 +33,4 @@
 
 | # | Problem | Difficulty | Solution | Complexity | Brief Approach |
 | :-: | :--- | :-: | :-: | :-: | :--- |
-| — | *No extra problems added yet* | — | — | — | — |
+| 546 | [Remove Boxes](https://leetcode.com/problems/remove-boxes/) | Hard | [Python](./546-remove-boxes/solution.py) | `O(n^4)` / `O(n^3)` | [Interval DP `dp(l, r, k)` tracking trailing matching count](./546-remove-boxes/README.md) |

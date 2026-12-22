@@ -316,7 +316,17 @@
           "id": 11,
           "title": "Container With Most Water",
           "slug": "container-with-most-water",
-          "difficulty": "Medium"
+          "difficulty": "Medium",
+          "solution": {
+            "folder": "11-container-with-most-water",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(n)",
+            "space": "O(1)",
+            "summary": "Two pointers converging from ends",
+            "approach": "Advance the shorter boundary inward to maximize area"
+          }
         },
         {
           "id": 42,
@@ -1190,7 +1200,24 @@
           }
         }
       ],
-      "extras": []
+      "extras": [
+        {
+          "id": 546,
+          "title": "Remove Boxes",
+          "slug": "remove-boxes",
+          "difficulty": "Hard",
+          "solution": {
+            "folder": "546-remove-boxes",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(n^4)",
+            "space": "O(n^3)",
+            "summary": "Memoized 3-D interval DP with trailing count `k`",
+            "approach": "Interval DP `dp(l, r, k)` tracking trailing matching count"
+          }
+        }
+      ]
     },
     {
       "num": "15",
@@ -1246,7 +1273,24 @@
           "difficulty": "Medium"
         }
       ],
-      "extras": []
+      "extras": [
+        {
+          "id": 44,
+          "title": "Wildcard Matching",
+          "slug": "wildcard-matching",
+          "difficulty": "Hard",
+          "solution": {
+            "folder": "44-wildcard-matching",
+            "files": [
+              "solution.py"
+            ],
+            "time": "O(m*n)",
+            "space": "O(1)",
+            "summary": "Greedy two-pointer `*` backtracking",
+            "approach": "Greedy pointer scan backtracking to last `*` on mismatch"
+          }
+        }
+      ]
     },
     {
       "num": "16",
